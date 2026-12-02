@@ -1,5 +1,9 @@
 # Engage Digital Messaging - Android master #
 
+## Engage Digital Messaging - Android 3.4.3 (December 2nd, 2026) ##
+- Fix: remove duplicated Content-Type header added by Volley. RD-47134
+- Improvement: bump Volley version to 1.0.1 (was 1.0.0). RD-47134
+
 ## Engage Digital Messaging - Android 3.4.2 (July 1st, 2026) ##
 - Fix: in some cases the map on location messages could not be displayed. RD-42078
 - Fix: using the physical back button was doing nothing on devices running on Android 17. RD-40389
